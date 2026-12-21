@@ -1,0 +1,13 @@
+{
+  "name": "lunris-drive-core",
+  "version": "0.3.0-recovered.1",
+  "description": "Offline token, usage, capability and document utilities recovered from Lunris Drive",
+  "type": "module",
+  "private": true,
+  "exports": "./index.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test core.test.mjs",
+    "demo": "node cli.mjs demo"
+  }
+}
